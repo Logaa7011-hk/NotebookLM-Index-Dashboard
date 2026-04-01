@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NotebookLM 索引控制台</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    
+    <main class="container">
+        <header class="main-header">
+            <div class="hero">
+                <h1>NotebookLM <span class="accent">Index</span></h1>
+                <p class="subtitle">Your personalized knowledge workspace dashboard.</p>
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="搜索笔记本...">
+                    <select id="category-select">
+                        <option value="all">所有分类</option>
+                        <option value="人文哲学">人文哲学</option>
+                        <option value="技术开发">技术开发</option>
+                        <option value="金融交易">金融交易</option>
+                        <option value="语言学习">语言学习</option>
+                        <option value="个人成长">个人成长</option>
+                    </select>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="refresh-btn" class="btn-primary">
+                    <span class="icon">🔄</span> 刷新笔记
+                </button>
+            </div>
+        </header>
+
+        <section id="notebooks-grid" class="grid">
+            <!-- Notebook cards will be injected here -->
+            <div class="card loading">
+                <div class="skeleton-shimmer"></div>
+            </div>
+            <div class="card loading">
+                <div class="skeleton-shimmer"></div>
+            </div>
+            <div class="card loading">
+                <div class="skeleton-shimmer"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
